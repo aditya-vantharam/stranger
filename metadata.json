@@ -1,0 +1,6 @@
+{
+  "name": "StrangerConnect",
+  "description": "Free anonymous random text, voice, and video chat platform with real-time matchmaking, WebRTC calling, safety moderation, and an admin console.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
